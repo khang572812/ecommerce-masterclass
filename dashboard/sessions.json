@@ -1,0 +1,58 @@
+[
+ {
+  "buoi": 1,
+  "ten": "Tổng quan TMĐT",
+  "ly_thuyet": "10/10",
+  "diem10": 10,
+  "trang_thai": "Đạt lý thuyết",
+  "nhom": "dat"
+ },
+ {
+  "buoi": 2,
+  "ten": "Cơ chế sàn",
+  "ly_thuyet": "13/15",
+  "diem10": 8.67,
+  "trang_thai": "Đạt lý thuyết",
+  "nhom": "dat"
+ },
+ {
+  "buoi": 3,
+  "ten": "Công việc vận hành",
+  "ly_thuyet": "13/15",
+  "diem10": 8.67,
+  "trang_thai": "Đạt lý thuyết",
+  "nhom": "dat"
+ },
+ {
+  "buoi": 4,
+  "ten": "Customer Journey",
+  "ly_thuyet": "14/15",
+  "diem10": 9.33,
+  "trang_thai": "Đạt lý thuyết",
+  "nhom": "dat"
+ },
+ {
+  "buoi": 5,
+  "ten": "KPI chuyên sâu",
+  "ly_thuyet": "Chưa có",
+  "diem10": null,
+  "trang_thai": "Đã nhận bài giảng, chờ đánh giá",
+  "nhom": "cho"
+ },
+ {
+  "buoi": 6,
+  "ten": "Doanh thu, chi phí, lợi nhuận",
+  "ly_thuyet": "—",
+  "diem10": null,
+  "trang_thai": "Chưa học",
+  "nhom": "chua"
+ },
+ {
+  "buoi": 7,
+  "ten": "Kiểm tra tổng hợp",
+  "ly_thuyet": "—",
+  "diem10": null,
+  "trang_thai": "Chưa học",
+  "nhom": "chua"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "B1-TH",
+  "buoi": 1,
+  "bai": "Nghiên cứu thị trường và tính lợi nhuận",
+  "trang_thai": "Chưa thấy bài nộp",
+  "ghi_chu": "Hồ sơ không có đề chi tiết"
+ },
+ {
+  "id": "B2-BC",
+  "buoi": 2,
+  "bai": "So sánh báo cáo kỳ 1/kỳ 2 (CTR, CR, doanh thu)",
+  "trang_thai": "Chưa xác nhận nộp",
+  "ghi_chu": "Có thể đã làm nhưng không có bằng chứng; xếp vào chưa nộp"
+ },
+ {
+  "id": "B3-BC",
+  "buoi": 3,
+  "bai": "Báo cáo gửi cấp trên",
+  "trang_thai": "Chưa nộp",
+  "ghi_chu": "Đề gốc thiếu; sẽ dùng đề tương đương mới"
+ },
+ {
+  "id": "B4-CASE",
+  "buoi": 4,
+  "bai": "Case tự luận giá đỡ 129k (phễu 2 tuần, 10 điểm)",
+  "trang_thai": "Chưa nộp",
+  "ghi_chu": ""
+ },
+ {
+  "id": "B5-LAB",
+  "buoi": 5,
+  "bai": "Lab tính 10 KPI (tấm lót bàn 7 ngày)",
+  "trang_thai": "Chưa nộp",
+  "ghi_chu": "Bước tiếp theo"
+ },
+ {
+  "id": "B5-TL",
+  "buoi": 5,
+  "bai": "Tự luận + báo cáo cấp trên về chiến dịch Ads",
+  "trang_thai": "Chưa nộp",
+  "ghi_chu": "Rubric công bố trước khi chấm"
+ },
+ {
+  "id": "B5-ABC",
+  "buoi": 5,
+  "bai": "Case 3 chiến dịch A/B/C",
+  "trang_thai": "Chưa nộp",
+  "ghi_chu": ""
+ },
+ {
+  "id": "B5-FT",
+  "buoi": 5,
+  "bai": "Foundation Test 05 (15 câu, đạt 12/15)",
+  "trang_thai": "Chưa làm",
+  "ghi_chu": "Đạt thì mở Buổi 6"
+ }
+]
